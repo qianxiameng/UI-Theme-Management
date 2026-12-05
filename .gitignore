@@ -1,4 +1,20 @@
+<<<<<<< HEAD
 node_modules/
 dist/
 src/theme-ins-ui/
 src/美化查看/
+=======
+node_modules
+
+.DS_Store
+Thumbs.db
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+auto-imports.d.ts
+components.d.ts
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
