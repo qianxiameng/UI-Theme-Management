@@ -276,9 +276,12 @@ importers:
       webpack-obfuscator:
         specifier: ^3.6.1
         version: 3.6.1(javascript-obfuscator@5.12.0)(webpack@5.113.0)
+<<<<<<< HEAD
       ws:
         specifier: ^8.23.2
         version: 8.23.2
+=======
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
       yaml-loader:
         specifier: ^0.9.0
         version: 0.9.0
@@ -1432,9 +1435,15 @@ packages:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
 
+<<<<<<< HEAD
   chokidar@6.0.0:
     resolution: {integrity: sha512-Ec2Z7wpcKBiMpR7DxteoqS/sq5G5d2A4fpxzPv6+fD7xNNdrTghn7L11YwV5EN1B3i72Erc3XVT5FkWIDx90+A==}
     engines: {node: '>= 22.22'}
+=======
+  chokidar@6.0.1:
+    resolution: {integrity: sha512-DdCUGv60+pqzfkIoaZhg1n+tbyRB7BpSoBgcTX0d+rIVjrOqOC0VjBjkqMN207DzuCyzSpKOS4rqNCTS7VMCpA==}
+    engines: {node: '>= 20.19.0'}
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
 
   chrome-trace-event@1.0.4:
     resolution: {integrity: sha512-rNjApaLzuwaOTjCiT8lSDdGN1APCiqkChLMJxJPWLunPAt5fy8xgU9/jNOchV84wfIxrA0lRQB7oCT8jrn/wrQ==}
@@ -5487,7 +5496,11 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
+<<<<<<< HEAD
   chokidar@6.0.0:
+=======
+  chokidar@6.0.1:
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
     dependencies:
       readdirp: 5.1.1
 
@@ -8367,7 +8380,11 @@ snapshots:
       '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@6.0.3))
       '@vue/devtools-api': 8.2.1
       ast-walker-scope: 0.10.0
+<<<<<<< HEAD
       chokidar: 6.0.0
+=======
+      chokidar: 6.0.1
+>>>>>>> 544308b25e237580023b0a95e4421e500023d304
       confbox: 0.3.2
       local-pkg: 2.0.0
       magic-string: 1.4.5
