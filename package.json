@@ -74,7 +74,10 @@
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.3",
     "webpack-obfuscator": "^3.6.1",
+<<<<<<< HEAD
     "ws": "^8.23.2",
+=======
+>>>>>>> 874e8644f43c17b3cace24e9ffb112cbc58da4ba
     "yaml-loader": "^0.9.0"
   },
   "dependencies": {
