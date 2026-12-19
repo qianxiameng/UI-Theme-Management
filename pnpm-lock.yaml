@@ -276,9 +276,12 @@ importers:
       webpack-obfuscator:
         specifier: ^3.6.1
         version: 3.6.1(javascript-obfuscator@5.12.1)(webpack@5.114.1)
+<<<<<<< HEAD
       ws:
         specifier: ^8.23.4
         version: 8.23.4
+=======
+>>>>>>> ff8b18154b005eb6d0376a11ef6c9c1cbcc6440b
       yaml-loader:
         specifier: ^0.9.0
         version: 0.9.0
